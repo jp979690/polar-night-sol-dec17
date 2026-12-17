@@ -1,3 +1,4 @@
+// Revision: risk limits and order caps re-checked before submission.
 // Polar Night SOL Hourly Sprint — an original cross-sectional momentum strategy
 // for the make.fun hourly Solana bars harness (vendor/makefun-bars.ts).
 //
